@@ -1,0 +1,169 @@
+
+# Módulo 1
+
+### 1\. Comece Aqui
+
+#### *Objetivos de Aprendizagem*
+
+Ao concluir esse módulo, você será capaz de: 
+* **Lembrar** dos fatos que promoveram a evolução tecnológica dos dispositivos computacionais (conhecimento factual) e;
+
+* **Entender** o que são as TDIC e a sua utilidade na produção de conhecimento e na comunicação humana (conhecimento conceitual).
+
+Esta seção apresenta o tema do capítulo, os objetivos do material e sua estruturação. Aqui você encontrará informações sobre como estudar os conteúdos e quais recursos serão utilizados ao longo do capítulo.
+
+---
+
+### 2\. Explorando o Problema
+
+#### *Para que serve esta seção?*
+
+Nesta seção, são levantadas questões norteadoras que ajudarão a compreender o tema abordado. São feitas perguntas reflexivas para instigar a curiosidade e contextualizar os desafios enfrentados na área de estudo.
+
+---
+
+### 3\. Aprofundando o Conhecimento
+
+#### *Para que serve esta seção?*
+
+Aqui você encontrará o conteúdo principal do capítulo, que pode ser apresentado em diferentes formatos: textos escritos, vídeos, áudios, imagens, infográficos, podcasts e outros recursos didáticos. Essa seção pode ser dividida em subtópicos para facilitar a compreensão.
+
+Introdução às Tecnologias Digitais de Informação e Comunicação  
+	Contextualizar de forma breve a evolução do hardware, software e da Internet.  
+	  
+	Explanar e diferenciar a floresta de Siglas: TI, TIC, NTIC, NTIT, NTICx … TDIC, no contexto da Educação. 
+
+	Teóricos ??? Toffler, Castels, Senett, Bauman e outros (devemos utilizar? quais?)
+
+Inteligência Artificial e o Direito à Propriedade Intelectual   
+	Contextualizar de forma breve a evolução das Inteligências Artificiais (Asimov, Teste de Turing, anos 60, inverno da IA, retomada, anos atuais).
+
+	Funcionamento básico das IAs Generativas.
+
+	Questões éticas e legais.
+
+---
+
+### 4\. Mãos na Massa
+
+#### *Para que serve esta seção?*
+
+Esta seção propõe desafios, atividades e exercícios não avaliativos para ajudar na fixação do conteúdo. As atividades podem ser práticas ou teóricas e servem para estimular a aplicação do conhecimento.
+
+---
+
+### 5\. Fechando o Capítulo
+
+#### *Para que serve esta seção?*
+
+Aqui são feitas reflexões finais sobre o conteúdo estudado. O estudante encontrará um resumo das principais ideias, além de um checklist para marcar os saberes desenvolvidos ao longo do capítulo.
+
+---
+
+### 6\. Exercícios Avaliativos
+
+#### *Para que serve esta seção?*
+
+Esta seção contém questões de múltipla escolha para avaliar a compreensão do estudante. Cada questão deve ter **três alternativas**, sendo apenas uma correta. Sempre que possível, utilize modelos estruturados, com texto base, enunciado e distratores plausíveis.
+
+#### Modelo de Questão:
+
+| Questão |  |
+| ----- | :---- |
+| **Enunciado** | \[Descreva o problema a ser resolvido\] |
+| **Capítulo** | \[Indique a unidade\] |
+| **Alternativas** | **a)** \[Opção\] |
+|  | **b)** \[Opção\] |
+|  | **c)** \[Opção\] |
+| **Gabarito e feedback** | \[Indique a alternativa correta e explique o porquê\] |
+
+⚠ **Evite questões do tipo 'verdadeiro ou falso' e alternativas como 'nenhuma das anteriores' ou 'todas as alternativas estão incorretas'.**
+
+---
+
+### 7\. Referências e Materiais Complementares
+
+#### *Para que serve esta seção?*
+
+Aqui são listadas todas as fontes utilizadas no desenvolvimento do capítulo, além de materiais complementares recomendados para aprofundamento do estudo. Caso os recursos indicados sejam vídeos ou áudios longos, informe os trechos específicos a serem assistidos ou ouvidos.
+
+#### Modelo de Referência:
+
+- **Livros:** SOBRENOME, Nome. *Título do livro*. Edição. Local: Editora, Ano.  
+- **Artigos:** SOBRENOME, Nome. *Título do artigo*. Nome da Revista, v. XX, n. X, p. XX-XX, Ano. Disponível em: \[URL\]. Acesso em: \[data\].  
+- **Vídeos:** Nome do Canal. *Título do vídeo*. \[Duração\]. Disponível em: \[URL\]. Acesso em: \[data\].  
+- **Podcasts:** Nome do Autor. *Título do podcast*. \[Duração\]. Disponível em: \[URL\]. Acesso em: \[data\].
+
+---
+
+## D. Conteúdo para Implementação
+
+Preenchido pelo(a) conteudista.
+
+### **Seção 1\. Comece Aqui**
+
+\[Nesta seção, desenvolva um texto introdutório com, no mínimo, 500 caracteres sem espaço.\]
+
+### **Seção 2\. Explorando o Problema**
+
+\[Nesta seção, desenvolva o texto da problematização com, no mínimo, 700 caracteres sem espaço.\]
+
+### **Seção 3\. Aprofundando o Conhecimento**
+
+	
+
+## **📎 Conexões**
+
+### **Seção 4\. Mãos na Massa**
+
+\[Descrição de atividades e desafios.\]
+
+### 
+
+### **Seção 5\. Fechando o Capítulo**
+
+### **Seção 6\. Exercícios Avaliativos**
+
+ 
+
+### **Seção 7\. Referências e Materiais Complementares**
+
+\[Lista de referências de todas as fontes utilizadas no desenvolvimento do conteúdo, incluindo mídias e links.\]
+
+# **Ideias de Sessões para Materiais Complementares**
+
+## **📖 Para pensar junto**
+
+Leituras complementares que dialogam com o tema do capítulo. 
+
+## **📎 Conexões**
+
+Sugestões de conteúdos digitais —  vídeos, sites, canais, perfis… 
+
+## **🔍 Para ver de perto**
+
+Estudos de caso, experiências pedagógicas ou relatos de prática que mostram conceitos em contextos reais.
+
+## **🎧 Ouça só isso\!**
+
+Indicações de podcasts, entrevistas e áudios.
+
+## **🛠️ A Ferramenta em foco**
+
+Apresentação e dicas de uso de uma tecnologia, app ou recurso digital.
+
+## **🎨 Na linguagem da arte**
+
+Músicas, filmes, quadros, desenhos ou outras expressões artísticas que dialogam com os temas.
+
+## **🧩 Desafio prático**
+
+Atividade criativa ou proposta de ação.
+
+## **💬 Palavra-chave**
+
+Definições breves de termos teóricos ou técnicos.
+
+## **🔁 De volta para o futuro**
+
+Um olhar para o passado (e o futuro) do tema tratado: como ele surgiu, como evoluiu e quais são as tendências.
