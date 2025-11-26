@@ -1,16 +1,19 @@
 
-# Módulo 1
+# Módulo 2
 
 ### 1\. Comece Aqui
+
+#### Conhecimento Pedagógico
+
+Estamos de volta para mais um módulo de estudos de TDIC e Inovação Educacional. Vimos no módulo anterior que a integração entre as tecnologias da informação e comunicação provocaram inovações tecnológicas num espaço de tempo cada vez menor e de maneira incremental, revolucionando as atividades humanas que foram potencializadas por dispositivos computacionais (hardware) interconectados fornecendo aplicativos (software) para as mais diversas tarefas [texto meu, mas devo me apoiar em alguém]. Essa evolução toda, desde seu início, "bateu na porta da escola" e foi sendo paulatinamente aceita e utilizada. Mas, será que basta integrar essas ferramentas ao cotidiano escolar? Se existe um aplicativo para fazer isso ou aquilo, basta usá-lo em sala de aula? As tecnologias, de uma forma geral, são consequência do desenvolvimento humano e não são tão recentes. Antes de pensarmos no seu uso, especialmente no ambiente educacional, temos que lembrar que o objetivo máximo nesse contexto é que o ser humano aprenda. Vamos conhecer (ou lembrar de) algumas ferramentas pedagógicas que permitem planejar e promover o ensino de conteúdos específicos de forma integrada às TDIC, estas últimas atuando como recursos facilitadores do ensino e da aprendizagem.
 
 #### *Objetivos de Aprendizagem*
 
 Ao concluir esse módulo, você será capaz de: 
-* **Lembrar** dos fatos que promoveram a evolução tecnológica dos dispositivos computacionais (conhecimento factual) e;
-
-* **Entender** o que são as TDIC e a sua utilidade na produção de conhecimento e na comunicação humana (conhecimento conceitual).
-
-Esta seção apresenta o tema do capítulo, os objetivos do material e sua estruturação. Aqui você encontrará informações sobre como estudar os conteúdos e quais recursos serão utilizados ao longo do capítulo.
+* **Entender e Explicar** a Taxonomia dos Objetivos Educacionais de Benjamin Bloom revisada por Anderson e Krathwohl;
+* **Entender** o framework TPACK dando exemplo de sua utilização;
+* **Produzir** um plano de aula utilizando os frameworks TPACK e a Taxonomia de Bloom.
+* **
 
 ---
 
