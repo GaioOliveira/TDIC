@@ -11,6 +11,7 @@ Encerrando o módulo, vamos revisitar as metodologias ativas, já que elas permi
 #### *Objetivos de Aprendizagem*
 
 Ao concluir esse módulo, você será capaz de: 
+* **Recordar** as Metodologias Ativas e o seu papel na aprendizagem escolar;
 * **Entender e Explicar** a Taxonomia dos Objetivos Educacionais de Benjamin Bloom revisada por Anderson e Krathwohl;
 * **Entender** o framework TPACK dando exemplo de sua utilização;
 * **Produzir** um plano de aula utilizando os frameworks TPACK e a Taxonomia de Bloom.
